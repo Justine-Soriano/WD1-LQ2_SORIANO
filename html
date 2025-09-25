@@ -1,0 +1,92 @@
+html {
+    height: 100%;
+}
+
+body{
+    background-image: url(11.background.jpg); /* Example image filename */
+    height: 100%;
+    display: flex;           /* 12. display: flex; to enable flexbox */
+    justify-content: center; /* 13. horizontal centering */
+    align-items: center;     /* 14. vertical centering */
+}
+
+.login-form {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px 10px 100px 10px black;
+    display: flex;
+    justify-content: space-around; /* horizontal centering within form */
+}
+
+.header-text{
+    padding: 30px 20px 10px 30px;
+    margin: 20px;
+    border-radius: 10px;
+    color: white;                      /* 15. text color */
+    font-size: 24px;                  /* 16. font size */
+    font-weight: bold;                /* 17. font weight */
+    display: flex;
+    justify-content: center; /* horizontal centering */
+    align-items: center;    /* vertical centering */
+    background-color: black;
+}
+
+form{
+    margin:30px 50px 30px 10px;
+}
+
+.uname-row{
+    margin-bottom: 25px
+}
+
+/* 18. Styling labels */
+label {
+    display: block;
+    font: 20px "Bitcount Grid Double", serif;
+}
+
+/* 19. Styling input fields */
+input[type=text], input[type=password] {
+    width: 100%;
+    height: 30px;
+    padding: 10px 0px 10px 5px;
+    font-size: 20px;
+    border-radius: 5px;
+    border-color: lightgray;
+}
+
+/* 20. Link style for forgot-password */
+.forgot-password {
+    text-decoration: underline;
+    color: blue;
+    cursor: pointer;
+}
+
+/* 21-23. Styling for .fp-desc */
+.fp-desc {
+    font-size: 14px;              /* 21. font size */
+    color: gray;                  /* 22. font color */
+    margin-top: 10px;             /* 23. margin */
+}
+
+.submit-button {
+    padding: 10px 20px;           /* 24. padding */
+    color: white;
+    font-weight: bold;            /* 25. font weight */
+    text-transform: uppercase;
+    background-color: black;
+    border-radius: 5px;
+}
+
+/* 26-27. Styling button hover */
+.submit-button:hover {
+    background-color: darkgray;    /* 27. change BG on hover */
+    cursor: pointer;               /* 27. cursor pointer */
+}
+
+/* 28-30. Styling for input focus */
+input[type=text]:focus, input[type=password]:focus {
+    border-color: black;           /* 29. border color on focus */
+    outline: none;                 /* 29. remove default outline */
+    box-shadow: 0 0 5px black;    /* 30. subtle box-shadow */
+}
